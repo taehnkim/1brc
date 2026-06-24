@@ -45,3 +45,5 @@ OR
 npm run node measurements.txt
 ```
 
+_Maintenance note: README touched on 2026-06-24._
+
