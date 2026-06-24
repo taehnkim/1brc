@@ -17,7 +17,7 @@ Current Best Run (Macbook Pro M4 48GB RAM) - ***9.22s***:
 
 1. Clone the repo: https://github.com/gunnarmorling/1brc
 2. Install jdk (make sure it's v21): `brew install openjdk@21`
-3. Add jdk is in your rc path, either .zshrc or .bashrc (instructions in installation output)
+3. Add jdk to your rc path, either .zshrc or .bashrc (instructions in installation output)
 4. Run `./mvnw clean verify`
 5. Run `./create_measurements_fast.sh 1000000000`
     _NOTE: file is 13.8GB, make sure you have enough space_
