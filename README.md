@@ -2,6 +2,8 @@
 
 Tae's attempt at the 1 Billion Row Challenge in Bun/Typescript
 
+_Maintenance note: docs refreshed for cloud branch validation._
+
 Current Best Run (Macbook Pro M4 48GB RAM) - ***9.22s***:
 
 ```
